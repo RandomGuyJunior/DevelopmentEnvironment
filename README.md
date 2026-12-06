@@ -1,5 +1,8 @@
 # RandomGuy Development Environment
 
+**Independent Modded BAR deployment:** See the [operator handover and linked component repositories](https://github.com/RandomGuyJunior/DevelopmentEnvironment/blob/main/HANDOVER.md) for installation order, portability requirements and known limitations.
+
+
 This repository is the discovery catalog for installable RandomGuy/BAR mods.
 
 ## How a mod is discovered
